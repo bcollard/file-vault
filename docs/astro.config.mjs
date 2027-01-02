@@ -42,6 +42,13 @@ export default defineConfig({
 				{ tag: 'meta', attrs: { property: 'og:image', content: OG_IMAGE } },
 				{ tag: 'meta', attrs: { property: 'og:image:width', content: '1200' } },
 				{ tag: 'meta', attrs: { property: 'og:image:height', content: '630' } },
+				{
+					tag: 'meta',
+					attrs: {
+						property: 'og:image:alt',
+						content: 'file-vault: end-to-end encrypted file sharing with expiring, limited-use links. Self-hosted on Google Cloud Run, open source.'
+					}
+				},
 				{ tag: 'meta', attrs: { name: 'twitter:image', content: OG_IMAGE } },
 				...analytics(process.env.GA_MEASUREMENT_ID)
 			],
